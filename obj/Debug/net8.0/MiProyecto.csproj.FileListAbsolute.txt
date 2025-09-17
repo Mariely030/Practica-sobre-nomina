@@ -1,0 +1,14 @@
+/Users/rossemmp/MiProyecto/bin/Debug/net8.0/MiProyecto
+/Users/rossemmp/MiProyecto/bin/Debug/net8.0/MiProyecto.deps.json
+/Users/rossemmp/MiProyecto/bin/Debug/net8.0/MiProyecto.runtimeconfig.json
+/Users/rossemmp/MiProyecto/bin/Debug/net8.0/MiProyecto.dll
+/Users/rossemmp/MiProyecto/bin/Debug/net8.0/MiProyecto.pdb
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.AssemblyInfoInputs.cache
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.AssemblyInfo.cs
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.csproj.CoreCompileInputs.cache
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.dll
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/refint/MiProyecto.dll
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.pdb
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/MiProyecto.genruntimeconfig.cache
+/Users/rossemmp/MiProyecto/obj/Debug/net8.0/ref/MiProyecto.dll
